@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1642a0732da90422e26498c8';
+const CACHE_VERSION = '07a90509988f7a115dc1b996';
 /** @type {string} */
 const CACHE_PREFIX = '裂界遺火-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
