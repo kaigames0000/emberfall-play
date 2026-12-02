@@ -40,6 +40,8 @@ body::before {
 }
 .title-shell { width: min(100%, 27rem); margin-inline-end: clamp(0rem, 5vw, 6rem); }
 .title-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; }
+.title-native-link { position: fixed; top: max(.65rem, env(safe-area-inset-top)); left: max(.65rem, env(safe-area-inset-left)); z-index: 2; display: inline-flex; align-items: center; min-height: 36px; padding: 0 .65rem; border: 1px solid var(--border); background: #192233e6; color: #f3dec0; font-size: 12px; text-decoration: none; }
+.title-native-link:focus-visible { outline: 2px solid #a7e4d0; outline-offset: 2px; }
 .title-heading button { flex: 0 0 auto; min-height: 36px; font: inherit; cursor: pointer; }
 .title-heading button:focus-visible, .home-settings button:focus-visible { outline: 2px solid #a7e4d0; outline-offset: 2px; }
 .home-settings {
@@ -232,6 +234,7 @@ body::before {
   .title-screen { padding-block: max(.375rem, env(safe-area-inset-top)) max(.375rem, env(safe-area-inset-bottom)); }
   .title-heading { position: relative; display: block; }
   .title-heading button { position: absolute; inset: -3px 0 auto auto; }
+  .title-native-link { position: absolute; inset: 0 4.6rem auto auto; min-height: 34px; }
   .title-shell h1 { font-size: 1.9rem; margin-bottom: .45rem; }
   .title-roster { gap: .45rem; padding: .5rem; }
   .roster-create > fieldset { gap: .4rem; }
